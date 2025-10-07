@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>eStore - Bootstrap Version</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="css_files/style.css" />
+    <!-- script Link  -->
+    <script src="Java_script/script.js"></script>
+  </head>
+  <body>
+    <!-- Top Bar -->
+    <div class="bg-light border-bottom d-none d-md-block py-2">
+      <div class="container">
+        <div class="row align-items-center small">
+          <div class="col-md-3">
+            <i class="fas fa-phone"></i> Need help? Call us:
+            <a href="tel:+12345678900" class="text-decoration-none"
+              >+92 (306) 3813338</a
+            >
+          </div>
+          <div class="col-md-6">
+            <div
+              class="position-relative text-center"
+              style="height: 25px; overflow: hidden"
+            >
+              <div
+                class="promo-item active d-flex align-items-center justify-content-center gap-2"
+              >
+                <i class="fas fa-tag text-danger"></i>
+                <span class="promo-text">20% off on your first order</span>
+              </div>
+              <div
+                class="promo-item d-flex align-items-center justify-content-center gap-2"
+              >
+                <i class="fas fa-undo text-success"></i>
+                <span class="promo-text">30 days money back guarantee</span>
+              </div>
+              <div
+                class="promo-item d-flex align-items-center justify-content-center gap-2"
+              >
+                <i class="fas fa-truck text-primary"></i>
+                <span class="promo-text">Free shipping on orders over $50</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="d-flex justify-content-end gap-2">
+              <div class="dropdown">
+                <button
+                  class="btn btn-sm btn-light dropdown-toggle"
+                  type="button"
+                  data-bs-toggle="dropdown"
+                >
+                  <img
+                    src="https://flagcdn.com/w20/us.png"
+                    alt="EN"
+                    width="20"
+                  />
+                  EN
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">EN</a></li>
+                  <li><a class="dropdown-item" href="#">FR</a></li>
+                </ul>
+              </div>
+              <div class="dropdown">
+                <button
+                  class="btn btn-sm btn-light dropdown-toggle"
+                  type="button"
+                  data-bs-toggle="dropdown"
+                >
+                  $ USD
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">USD</a></li>
+                  <li><a class="dropdown-item" href="#">EUR</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Top Bar -->
+    <div class="bg-light border-bottom d-md-none py-2">
+      <div class="container">
+        <div
+          class="position-relative text-center"
+          style="height: 25px; overflow: hidden"
+        >
+          <div
+            class="promo-item active d-flex align-items-center justify-content-center gap-2 small"
+          >
+            <i class="fas fa-tag text-danger"></i>
+            <span>20% off on your first order</span>
+          </div>
+          <div
+            class="promo-item d-flex align-items-center justify-content-center gap-2 small"
+          >
+            <i class="fas fa-undo text-success"></i>
+            <span>30 days money back guarantee</span>
+          </div>
+          <div
+            class="promo-item d-flex align-items-center justify-content-center gap-2 small"
+          >
+            <i class="fas fa-truck text-primary"></i>
+            <span>Free shipping on orders over $50</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header -->
+    <div class="bg-white border-bottom py-3 py-md-4">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-4 col-md-3">
+            <h1 class="h3 h2-md fw-bold mb-0">eStore</h1>
+          </div>
+          <div class="col-md-6 d-none d-md-block">
+            <div class="position-relative mx-auto" style="max-width: 500px">
+              <input
+                type="text"
+                class="form-control rounded-pill ps-4 pe-5"
+                placeholder="Search for products"
+                style="padding: 10px 50px 10px 20px"
+              />
+              <button
+                class="btn btn-primary rounded-circle position-absolute top-50 end-0 translate-middle-y me-1"
+                style="width: 40px; height: 40px"
+              >
+                <i class="fas fa-search"></i>
+              </button>
+            </div>
+          </div>
+          <div class="col-8 col-md-3">
+            <div
+              class="d-flex justify-content-end align-items-center gap-2 gap-md-3"
+            >
+              <button
+                class="btn btn-link text-dark p-0 d-md-none position-relative fs-5"
+              >
+                <i class="fas fa-search"></i>
+              </button>
+              <button class="btn btn-link text-dark p-0 position-relative fs-5">
+                <i class="far fa-user"></i>
+              </button>
+              <button class="btn btn-link text-dark p-0 position-relative fs-5">
+                <i class="far fa-heart"></i>
+                <span
+                  class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-primary"
+                  style="font-size: 10px"
+                  >0</span
+                >
+              </button>
+              <button class="btn btn-link text-dark p-0 position-relative fs-5">
+                <i class="fas fa-shopping-cart"></i>
+                <span
+                  class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-primary"
+                  style="font-size: 10px"
+                  >3</span
+                >
+              </button>
+              <button
+                class="btn btn-link text-dark p-0 d-md-none fs-5"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+              >
+                <i class="fas fa-bars"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation - Centered -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+      <div class="container">
+        <button
+          class="navbar-toggler d-lg-none border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-center"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active fw-semibold" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" href="#">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" href="#">Category</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" href="#">Product Details</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" href="#">Cart</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" href="#">Checkout</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle fw-semibold"
+                href="#"
+                data-bs-toggle="dropdown"
+                >Dropdown</a
+              >
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" href="#">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section - Full Height -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <span
+              class="badge bg-primary bg-opacity-10 text-primary px-4 py-3 rounded-pill mb-3 hero-badge"
+              >New Collection 2025</span
+            >
+            <h1 class="display-4 fw-bold text-dark mb-3">
+              Discover Stylish <span class="text-primary">Fashion</span> For
+              Every Season
+            </h1>
+            <p class="text-muted mb-4 lead">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
+              tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+            </p>
+            <div class="mb-4 hero-buttons">
+              <a href="#" class="btn btn-primary btn-lg me-2 mb-2 btn-hover"
+                >Shop Now <i class="fas fa-arrow-right ms-2"></i
+              ></a>
+              <a
+                href="#"
+                class="btn btn-outline-secondary btn-lg mb-2 btn-hover"
+                >View Collection</a
+              >
+            </div>
+            <div class="d-flex flex-wrap gap-4">
+              <div class="d-flex align-items-center gap-2">
+                <i class="fas fa-truck text-primary fs-5"></i>
+                <span class="fw-semibold small">Free Shipping</span>
+              </div>
+              <div class="d-flex align-items-center gap-2">
+                <i class="fas fa-shield-alt text-primary fs-5"></i>
+                <span class="fw-semibold small">Secure Payment</span>
+              </div>
+              <div class="d-flex align-items-center gap-2">
+                <i class="fas fa-undo text-primary fs-5"></i>
+                <span class="fw-semibold small">Easy Returns</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 hero-image-container">
+            <div class="position-relative">
+              <img
+                src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&h=700&fit=crop"
+                alt="Fashion Model"
+                class="img-fluid rounded w-100"
+                style="max-height: 600px; object-fit: cover"
+              />
+              <div
+                class="position-absolute top-0 end-0 bg-primary text-white rounded-circle d-flex flex-column align-items-center justify-content-center fw-bold m-3 shadow d-none d-md-flex"
+                style="width: 100px; height: 100px"
+              >
+                <span class="fs-2">30%</span>
+                <span>OFF</span>
+              </div>
+              <div
+                class="position-absolute bg-white rounded shadow-sm p-3 d-flex align-items-center gap-3 d-none d-lg-flex"
+                style="top: 120px; left: -30px"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=100&h=100&fit=crop"
+                  alt="Product"
+                  class="rounded"
+                  style="width: 60px; height: 60px; object-fit: cover"
+                />
+                <div>
+                  <h6 class="mb-1 small fw-semibold">Summer Collection</h6>
+                  <div class="text-primary fw-bold">$89.99</div>
+                </div>
+              </div>
+              <div
+                class="position-absolute bg-white rounded shadow-sm p-3 d-flex align-items-center gap-3 d-none d-lg-flex"
+                style="bottom: 80px; right: -30px"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=100&h=100&fit=crop"
+                  alt="Product"
+                  class="rounded"
+                  style="width: 60px; height: 60px; object-fit: cover"
+                />
+                <div>
+                  <h6 class="mb-1 small fw-semibold">Casual Wear</h6>
+                  <div class="text-primary fw-bold">$59.99</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="bg-light py-5">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-lg-3 col-md-6">
+            <i class="fas fa-truck display-4 text-dark mb-3"></i>
+            <h3 class="h5 fw-semibold mb-3">Free Shipping</h3>
+            <p class="text-muted small">
+              Nulla sit morbi vestibulum eros duis amet, consectetur vitae
+              lacus. Ut quis tempor felis sed nunc vierra.
+            </p>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <i class="fas fa-piggy-bank display-4 text-dark mb-3"></i>
+            <h3 class="h5 fw-semibold mb-3">Money Back Guarantee</h3>
+            <p class="text-muted small">
+              Nullam gravida felis ac nunc tincidunt, sed ullamcorper justo
+              pulvinar. Vestibulum nec diam vitae eros.
+            </p>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <i class="fas fa-percent display-4 text-dark mb-3"></i>
+            <h3 class="h5 fw-semibold mb-3">Discount Offers</h3>
+            <p class="text-muted small">
+              Nulla ipsum nisi vel adipiscing amet, dignissim consectetur
+              ornare. Vestibulum quis posuere elit auctor.
+            </p>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <i class="fas fa-headset display-4 text-dark mb-3"></i>
+            <h3 class="h5 fw-semibold mb-3">24/7 Support</h3>
+            <p class="text-muted small">
+              Ipsum dolor amet sit consectetur adipiscing, nullam vitae euismod
+              tempor nunc felis vestibulum ornare.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Slider --->
+    <section class="py-5 slider-section">
+      <div class="container-fluid">
+        <div class="slider-container">
+          <div class="position-relative">
+            <button
+              class="btn btn-light border rounded-circle position-absolute top-50 start-0 translate-middle-y slider-buttons d-none d-md-flex"
+              style="width: 45px; height: 45px; z-index: 10; left: 30px"
+              onclick="slideProducts(-1)"
+            >
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="slider-wrapper" id="sliderWrapper">
+              <div
+                class="slider-card hover-lift bg-light rounded overflow-hidden text-center"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=400&h=400&fit=crop"
+                  alt="Fashion"
+                  class="w-100"
+                  style="height: 250px; object-fit: cover"
+                />
+                <div class="p-3">
+                  <h4 class="h6 fw-semibold mb-1">Quisque rutrum</h4>
+                  <p class="text-muted small mb-0">2 Products</p>
+                </div>
+              </div>
+              <div
+                class="slider-card hover-lift bg-light rounded overflow-hidden text-center"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=400&h=400&fit=crop"
+                  alt="T-Shirt"
+                  class="w-100"
+                  style="height: 250px; object-fit: cover"
+                />
+                <div class="p-3">
+                  <h4 class="h6 fw-semibold mb-1">Etiam ultricies</h4>
+                  <p class="text-muted small mb-0">4 Products</p>
+                </div>
+              </div>
+              <div
+                class="slider-card hover-lift bg-light rounded overflow-hidden text-center"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=400&h=400&fit=crop"
+                  alt="Chair"
+                  class="w-100"
+                  style="height: 250px; object-fit: cover"
+                />
+                <div class="p-3">
+                  <h4 class="h6 fw-semibold mb-1">Fusce fermentum</h4>
+                  <p class="text-muted small mb-0">4 Products</p>
+                </div>
+              </div>
+              <div
+                class="slider-card hover-lift bg-light rounded overflow-hidden text-center"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&h=400&fit=crop"
+                  alt="Bag"
+                  class="w-100"
+                  style="height: 250px; object-fit: cover"
+                />
+                <div class="p-3">
+                  <h4 class="h6 fw-semibold mb-1">Vestibulum ante</h4>
+                  <p class="text-muted small mb-0">4 Products</p>
+                </div>
+              </div>
+              <div
+                class="slider-card hover-lift bg-light rounded overflow-hidden text-center"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop"
+                  alt="Backpack"
+                  class="w-100"
+                  style="height: 250px; object-fit: cover"
+                />
+                <div class="p-3">
+                  <h4 class="h6 fw-semibold mb-1">Maecenas nec</h4>
+                  <p class="text-muted small mb-0">8 Products</p>
+                </div>
+              </div>
+              <div
+                class="slider-card hover-lift bg-light rounded overflow-hidden text-center"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1591561954555-607968c989ab?w=400&h=400&fit=crop"
+                  alt="Shopping Bag"
+                  class="w-100"
+                  style="height: 250px; object-fit: cover"
+                />
+                <div class="p-3">
+                  <h4 class="h6 fw-semibold mb-1">Aenean tellus</h4>
+                  <p class="text-muted small mb-0">4 Products</p>
+                </div>
+              </div>
+              <div
+                class="slider-card hover-lift bg-light rounded overflow-hidden text-center"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400&h=400&fit=crop"
+                  alt="Shoes"
+                  class="w-100"
+                  style="height: 250px; object-fit: cover"
+                />
+                <div class="p-3">
+                  <h4 class="h6 fw-semibold mb-1">Lorem ipsum</h4>
+                  <p class="text-muted small mb-0">6 Products</p>
+                </div>
+              </div>
+              <div
+                class="slider-card hover-lift bg-light rounded overflow-hidden text-center"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400&h=400&fit=crop"
+                  alt="Watch"
+                  class="w-100"
+                  style="height: 250px; object-fit: cover"
+                />
+                <div class="p-3">
+                  <h4 class="h6 fw-semibold mb-1">Dolor sit</h4>
+                  <p class="text-muted small mb-0">5 Products</p>
+                </div>
+              </div>
+            </div>
+            <button
+              class="btn btn-light border rounded-circle position-absolute top-50 end-0 translate-middle-y slider-buttons d-none d-md-flex"
+              style="width: 45px; height: 45px; z-index: 10; right: 30px"
+              onclick="slideProducts(1)"
+            >
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="display-6 fw-bold">Best Sellers</h2>
+          <p class="text-muted">
+            Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+            consectetur velit
+          </p>
+        </div>
+        <div class="row g-4">
+          <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+            <div class="card border hover-lift h-100">
+              <div class="position-relative overflow-hidden hover-scale">
+                <span
+                  class="position-absolute top-0 start-0 badge bg-primary m-3"
+                  >New</span
+                >
+                <img
+                  src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=500&h=500&fit=crop"
+                  class="card-img-top"
+                  alt="Product"
+                  style="height: 300px; object-fit: cover"
+                />
+              </div>
+              <div class="card-body">
+                <h5 class="card-title h6 fw-semibold">
+                  Lorem ipsum dolor sit amet
+                </h5>
+                <div class="mb-2">
+                  <span class="h5 fw-bold text-primary mb-0">$89.99</span>
+                </div>
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <div class="text-warning">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <span class="text-muted small">(42)</span>
+                </div>
+                <button class="btn btn-primary w-100 btn-hover">
+                  <i class="fas fa-shopping-bag me-2"></i>Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+            <div class="card border hover-lift h-100">
+              <div class="position-relative overflow-hidden hover-scale">
+                <span
+                  class="position-absolute top-0 start-0 badge bg-danger m-3"
+                  >Sale</span
+                >
+                <img
+                  src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&h=500&fit=crop"
+                  class="card-img-top"
+                  alt="Product"
+                  style="height: 300px; object-fit: cover"
+                />
+              </div>
+              <div class="card-body">
+                <h5 class="card-title h6 fw-semibold">
+                  Consectetur adipiscing elit
+                </h5>
+                <div class="mb-2">
+                  <span class="h5 fw-bold text-primary mb-0">$64.99</span>
+                  <span class="text-muted text-decoration-line-through ms-2"
+                    >$79.99</span
+                  >
+                </div>
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <div class="text-warning">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                  </div>
+                  <span class="text-muted small">(28)</span>
+                </div>
+                <button class="btn btn-primary w-100 btn-hover">
+                  <i class="fas fa-shopping-bag me-2"></i>Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+            <div class="card border hover-lift h-100">
+              <div class="position-relative overflow-hidden hover-scale">
+                <img
+                  src="https://images.unsplash.com/photo-1551537482-f2075a1d41f2?w=500&h=500&fit=crop"
+                  class="card-img-top"
+                  alt="Product"
+                  style="height: 300px; object-fit: cover"
+                />
+              </div>
+              <div class="card-body">
+                <h5 class="card-title h6 fw-semibold">
+                  Sed do eiusmod tempor incididunt
+                </h5>
+                <div class="mb-2">
+                  <span class="h5 fw-bold text-primary mb-0">$119.00</span>
+                </div>
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <div class="text-warning">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <span class="text-muted small">(56)</span>
+                </div>
+                <button class="btn btn-primary w-100 btn-hover">
+                  <i class="fas fa-shopping-bag me-2"></i>Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+            <div class="card border hover-lift h-100">
+              <div class="position-relative overflow-hidden hover-scale">
+                <span
+                  class="position-absolute top-0 start-0 badge bg-secondary m-3"
+                  >Sold Out</span
+                >
+                <img
+                  src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500&h=500&fit=crop"
+                  class="card-img-top"
+                  alt="Product"
+                  style="height: 300px; object-fit: cover"
+                />
+              </div>
+              <div class="card-body">
+                <h5 class="card-title h6 fw-semibold">
+                  Ut labore et dolore magna aliqua
+                </h5>
+                <div class="mb-2">
+                  <span class="h5 fw-bold text-primary mb-0">$75.50</span>
+                </div>
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <div class="text-warning">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                    <i class="far fa-star"></i>
+                  </div>
+                  <span class="text-muted small">(15)</span>
+                </div>
+                <button class="btn btn-secondary w-100" disabled>
+                  <i class="fas fa-ban me-2"></i>Sold Out
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Products -->
+    <section class="py-5">
+      <div class="container">
+        <div
+          class="d-flex justify-content-center gap-3 mb-5 flex-wrap filter-tabs"
+        >
+          <button
+            class="btn btn-primary rounded-pill px-4 filter-tab active"
+            data-category="all"
+          >
+            All
+          </button>
+          <button
+            class="btn btn-light rounded-pill px-4 filter-tab"
+            data-category="clothing"
+          >
+            Clothing
+          </button>
+          <button
+            class="btn btn-light rounded-pill px-4 filter-tab"
+            data-category="accessories"
+          >
+            Accessories
+          </button>
+          <button
+            class="btn btn-light rounded-pill px-4 filter-tab"
+            data-category="electronics"
+          >
+            Electronics
+          </button>
+        </div>
+        <div class="row g-4 mb-5" id="productsGrid">
+          <!-- Product 1 -->
+          <div
+            class="col-xl-3 col-lg-4 col-md-6 col-sm-6 filter-product-card show"
+            data-category="accessories"
+          >
+            <div class="card border h-100">
+              <div
+                class="position-relative overflow-hidden hover-scale"
+                style="
+                  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+                "
+              >
+                <span
+                  class="position-absolute top-0 start-0 badge bg-primary m-3"
+                  >Sale</span
+                >
+                <img
+                  src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop"
+                  class="card-img-top p-4"
+                  alt="Sneakers"
+                  style="height: 350px; object-fit: cover"
+                />
+                <button class="btn btn-primary filter-btn-cart">
+                  <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                </button>
+                <div class="d-flex flex-column gap-2 filter-action-icons">
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-heart"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-eye"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="fas fa-sync-alt"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title h6 fw-semibold">
+                  Lorem ipsum dolor sit amet
+                </h5>
+                <div class="mb-2">
+                  <span class="h5 fw-bold text-primary mb-0">$89.99</span>
+                  <span class="text-muted text-decoration-line-through ms-2"
+                    >$129.99</span
+                  >
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <div class="text-warning small">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <span class="text-muted small">(24)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Product 2 -->
+          <div
+            class="col-xl-3 col-lg-4 col-md-6 col-sm-6 filter-product-card show"
+            data-category="accessories"
+          >
+            <div class="card border h-100">
+              <div
+                class="position-relative overflow-hidden hover-scale"
+                style="
+                  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+                "
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&h=600&fit=crop"
+                  class="card-img-top p-4"
+                  alt="Tote Bag"
+                  style="height: 350px; object-fit: cover"
+                />
+                <button class="btn btn-primary filter-btn-cart">
+                  <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                </button>
+                <div class="d-flex flex-column gap-2 filter-action-icons">
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-heart"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-eye"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="fas fa-sync-alt"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title h6 fw-semibold">
+                  Consectetur adipiscing elit
+                </h5>
+                <div class="mb-2">
+                  <span class="h5 fw-bold text-primary mb-0">$249.99</span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <div class="text-warning small">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                  </div>
+                  <span class="text-muted small">(18)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Product 3 -->
+          <div
+            class="col-xl-3 col-lg-4 col-md-6 col-sm-6 filter-product-card show"
+            data-category="accessories"
+          >
+            <div class="card border h-100">
+              <div
+                class="position-relative overflow-hidden hover-scale"
+                style="
+                  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+                "
+              >
+                <span
+                  class="position-absolute top-0 start-0 badge bg-primary m-3"
+                  >New</span
+                >
+                <img
+                  src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=600&fit=crop"
+                  class="card-img-top p-4"
+                  alt="Sunglasses"
+                  style="height: 350px; object-fit: cover"
+                />
+                <button class="btn btn-primary filter-btn-cart">
+                  <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                </button>
+                <div class="d-flex flex-column gap-2 filter-action-icons">
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-heart"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-eye"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="fas fa-sync-alt"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title h6 fw-semibold">Sed do eiusmod tempor</h5>
+                <div class="mb-2">
+                  <span class="h5 fw-bold text-primary mb-0">$59.99</span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <div class="text-warning small">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                    <i class="far fa-star"></i>
+                  </div>
+                  <span class="text-muted small">(7)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Product 4 -->
+          <div
+            class="col-xl-3 col-lg-4 col-md-6 col-sm-6 filter-product-card show"
+            data-category="clothing"
+          >
+            <div class="card border h-100">
+              <div
+                class="position-relative overflow-hidden hover-scale"
+                style="
+                  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+                "
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=600&fit=crop"
+                  class="card-img-top p-4"
+                  alt="Hoodie"
+                  style="height: 350px; object-fit: cover"
+                />
+                <button class="btn btn-primary filter-btn-cart">
+                  <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                </button>
+                <div class="d-flex flex-column gap-2 filter-action-icons">
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-heart"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-eye"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="fas fa-sync-alt"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title h6 fw-semibold">
+                  Incididunt ut labore et dolore
+                </h5>
+                <div class="mb-2">
+                  <span class="h5 fw-bold text-primary mb-0">$79.99</span>
+                  <span class="text-muted text-decoration-line-through ms-2"
+                    >$99.99</span
+                  >
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <div class="text-warning small">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <span class="text-muted small">(32)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Products 5-8 -->
+          <div
+            class="col-xl-3 col-lg-4 col-md-6 col-sm-6 filter-product-card show"
+            data-category="accessories"
+          >
+            <div class="card border h-100">
+              <div
+                class="position-relative overflow-hidden hover-scale"
+                style="
+                  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+                "
+              >
+                <span
+                  class="position-absolute top-0 start-0 badge bg-primary m-3"
+                  >Sale</span
+                >
+                <img
+                  src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&h=600&fit=crop"
+                  class="card-img-top p-4"
+                  alt="Heels"
+                  style="height: 350px; object-fit: cover"
+                />
+                <button class="btn btn-primary filter-btn-cart">
+                  <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                </button>
+                <div class="d-flex flex-column gap-2 filter-action-icons">
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-heart"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-eye"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="fas fa-sync-alt"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title h6 fw-semibold">Magna aliqua ut enim</h5>
+                <div class="mb-2">
+                  <span class="h5 fw-bold text-primary mb-0">$129.99</span>
+                  <span class="text-muted text-decoration-line-through ms-2"
+                    >$179.99</span
+                  >
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <div class="text-warning small">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                  </div>
+                  <span class="text-muted small">(19)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-xl-3 col-lg-4 col-md-6 col-sm-6 filter-product-card show"
+            data-category="electronics"
+          >
+            <div class="card border h-100">
+              <div
+                class="position-relative overflow-hidden hover-scale"
+                style="
+                  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+                "
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=600&fit=crop"
+                  class="card-img-top p-4"
+                  alt="Backpack"
+                  style="height: 350px; object-fit: cover"
+                />
+                <button class="btn btn-primary filter-btn-cart">
+                  <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                </button>
+                <div class="d-flex flex-column gap-2 filter-action-icons">
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-heart"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-eye"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="fas fa-sync-alt"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title h6 fw-semibold">
+                  Quis nostrud exercitation
+                </h5>
+                <div class="mb-2">
+                  <span class="h5 fw-bold text-primary mb-0">$159.99</span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <div class="text-warning small">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <span class="text-muted small">(41)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-xl-3 col-lg-4 col-md-6 col-sm-6 filter-product-card show"
+            data-category="clothing"
+          >
+            <div class="card border h-100">
+              <div
+                class="position-relative overflow-hidden hover-scale"
+                style="
+                  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+                "
+              >
+                <span
+                  class="position-absolute top-0 start-0 badge bg-primary m-3"
+                  >New</span
+                >
+                <img
+                  src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&h=600&fit=crop"
+                  class="card-img-top p-4"
+                  alt="Denim Shirt"
+                  style="height: 350px; object-fit: cover"
+                />
+                <button class="btn btn-primary filter-btn-cart">
+                  <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                </button>
+                <div class="d-flex flex-column gap-2 filter-action-icons">
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-heart"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-eye"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="fas fa-sync-alt"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title h6 fw-semibold">Ullamco laboris nisi</h5>
+                <div class="mb-2">
+                  <span class="h5 fw-bold text-primary mb-0">$89.99</span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <div class="text-warning small">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                  </div>
+                  <span class="text-muted small">(28)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-xl-3 col-lg-4 col-md-6 col-sm-6 filter-product-card show"
+            data-category="accessories"
+          >
+            <div class="card border h-100">
+              <div
+                class="position-relative overflow-hidden hover-scale"
+                style="
+                  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+                "
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop"
+                  class="card-img-top p-4"
+                  alt="Black Sneakers"
+                  style="height: 350px; object-fit: cover"
+                />
+                <button class="btn btn-primary filter-btn-cart">
+                  <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                </button>
+                <div class="d-flex flex-column gap-2 filter-action-icons">
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-heart"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="far fa-eye"></i>
+                  </button>
+                  <button
+                    class="btn btn-light border rounded-circle filter-icon-btn"
+                    style="width: 45px; height: 45px"
+                  >
+                    <i class="fas fa-sync-alt"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title h6 fw-semibold">Aliquip ex ea commodo</h5>
+                <div class="mb-2">
+                  <span class="h5 fw-bold text-primary mb-0">$109.99</span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <div class="text-warning small">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <span class="text-muted small">(52)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center">
+          <a href="#" class="btn btn-primary btn-lg px-5 btn-hover">
+            View All Products <i class="fas fa-arrow-right ms-2"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="bg-light py-5">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-8">
+            <h2 class="h3 fw-bold mb-3">Join Our Newsletter</h2>
+            <p class="text-muted mb-4">
+              Subscribe to get special offers, free giveaways, and
+              once-in-a-lifetime deals.
+            </p>
+            <div class="row justify-content-center">
+              <div class="col-md-8 col-lg-6">
+                <div class="input-group input-group-lg">
+                  <input
+                    type="email"
+                    class="form-control"
+                    placeholder="Your email address"
+                  />
+                  <button class="btn btn-primary px-4" type="button">
+                    Subscribe
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-white py-5">
+      <div class="container">
+        <div class="row g-4">
+          <!-- eStore Column -->
+          <div class="col-lg-3 col-md-6">
+            <h4 class="fw-bold mb-4">eStore</h4>
+            <p class="text-muted small">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in
+              nibh vehicula, facilisis magna ut, consectetur lorem.
+            </p>
+            <div class="d-flex flex-column gap-3 mt-4">
+              <div class="d-flex align-items-start gap-2">
+                <i class="bi bi-geo-alt text-primary"></i>
+                <span class="small text-muted"
+                  >123 Fashion Street, New York, NY 10001</span
+                >
+              </div>
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-telephone text-primary"></i>
+                <span class="small text-muted">+1 (555) 123-4567</span>
+              </div>
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-envelope text-primary"></i>
+                <span class="small text-muted">hello@example.com</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Shop Column -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="fw-semibold mb-4">Shop</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >New Arrivals</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Bestsellers</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Women's Clothing</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Men's Clothing</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Accessories</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Sale</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Support Column -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="fw-semibold mb-4">Support</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Help Center</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Order Status</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Shipping Info</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Returns & Exchanges</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Size Guide</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Company Column -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="fw-semibold mb-4">Company</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >About Us</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Careers</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Press</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Affiliates</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Responsibility</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-muted text-decoration-none small"
+                  >Investors</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Download App Column -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="fw-semibold mb-4">Download Our App</h5>
+            <p class="text-muted small mb-3">
+              Shop on the go with our mobile app
+            </p>
+            <div class="d-flex gap-2 mb-4">
+              <a
+                href="#"
+                class="btn btn-light border d-flex align-items-center gap-2 px-3 py-2"
+              >
+                <i class="bi bi-apple fs-5"></i>
+                <span class="small">App Store</span>
+              </a>
+              <a
+                href="#"
+                class="btn btn-light border d-flex align-items-center gap-2 px-3 py-2"
+              >
+                <i class="bi bi-google-play fs-5"></i>
+                <span class="small">Google Play</span>
+              </a>
+            </div>
+            <h6 class="fw-semibold mb-3">Follow Us</h6>
+            <div class="d-flex gap-2">
+              <a
+                href="#"
+                class="btn btn-light border rounded-circle d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px"
+              >
+                <i class="bi bi-facebook"></i>
+              </a>
+              <a
+                href="#"
+                class="btn btn-light border rounded-circle d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px"
+              >
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a
+                href="#"
+                class="btn btn-light border rounded-circle d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px"
+              >
+                <i class="bi bi-twitter-x"></i>
+              </a>
+              <a
+                href="#"
+                class="btn btn-light border rounded-circle d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px"
+              >
+                <i class="bi bi-tiktok"></i>
+              </a>
+              <a
+                href="#"
+                class="btn btn-light border rounded-circle d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px"
+              >
+                <i class="bi bi-pinterest"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Payment & Copyright Section -->
+    <section class="bg-light py-4">
+      <div class="container">
+        <div class="row align-items-center text-center">
+          <div class="col-12 mb-3">
+            <div
+              class="d-flex justify-content-center align-items-center gap-3 flex-wrap"
+            >
+              <span class="text-muted small">We Accept:</span>
+              <i class="bi bi-credit-card fs-4 text-muted"></i>
+              <i class="bi bi-paypal fs-4 text-muted"></i>
+              <i class="bi bi-apple fs-4 text-muted"></i>
+              <i class="bi bi-google fs-4 text-muted"></i>
+              <i class="bi bi-shop fs-4 text-muted"></i>
+              <i class="bi bi-cash fs-4 text-muted"></i>
+            </div>
+          </div>
+          <div class="col-12 mb-2">
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+              <a href="#" class="text-muted text-decoration-none small"
+                >Terms of Service</a
+              >
+              <a href="#" class="text-muted text-decoration-none small"
+                >Privacy Policy</a
+              >
+              <a href="#" class="text-muted text-decoration-none small"
+                >Cookies Settings</a
+              >
+            </div>
+          </div>
+          <div class="col-12">
+            <p class="text-muted small mb-1">
+              © Copyright <strong>eStore</strong>. All Rights Reserved.
+            </p>
+            <p class="text-muted small mb-0">
+              Designed by
+              <a href="#" class="text-primary text-decoration-none"
+                >BootstrapMade</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" onclick="scrollToTop()">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
